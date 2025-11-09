@@ -1,0 +1,30 @@
+.section-3d {
+  background-color: #0a0a0a;
+  margin: 6rem auto;
+  padding: 4rem 2rem;
+  max-width: 900px;
+  border-radius: 20px;
+  box-shadow: inset 0 0 40px rgba(255, 255, 255, 0.03),
+              0 20px 60px rgba(255, 255, 255, 0.05);
+  text-align: center;
+  transition: all 0.5s ease;
+}
+
+.section-3d:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 40px 80px rgba(255, 255, 255, 0.1),
+              inset 0 0 20px rgba(255, 255, 255, 0.08);
+}
+
+.section-3d h2 {
+  color: #fff;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  text-transform: uppercase;
+}
+
+.section-3d p {
+  color: #b3b3b3;
+  line-height: 1.6;
+  font-size: 1.1rem;
+}

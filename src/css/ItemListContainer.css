@@ -1,0 +1,23 @@
+.item-list-container {
+  text-align: center;
+  padding: 3rem 1rem;
+  animation: fadeIn 1s ease-in-out;
+  border-top: 1px solid #5C5C5C;
+}
+
+.item-list-container h1 {
+  color: #fff;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.item-list-container p {
+  color: #b3b3b3;
+  font-size: 1.1rem;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
